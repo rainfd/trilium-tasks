@@ -197,3 +197,5 @@ docker compose down
 ## 许可证
 
 MIT License。详见 [`LICENSE`](LICENSE)。
+
+Multi-SA PR 链路已验证（2026-11-29）
